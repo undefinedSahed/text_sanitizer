@@ -1,0 +1,60 @@
+{
+  "restrictedWords": [
+    {
+      "word": "pay",
+      "alternatives": ["confirm order", "complete the order"]
+    },
+    {
+      "word": "payment",
+      "alternatives": ["order completion", "transaction"]
+    },
+    {
+      "word": "account",
+      "alternatives": ["profile", "Fiverr profile"]
+    },
+    {
+      "word": "email",
+      "alternatives": ["Fiverr inbox", "message"]
+    },
+    {
+      "word": "gmail",
+      "alternatives": ["Fiverr inbox"]
+    },
+    {
+      "word": "number",
+      "alternatives": ["contact details (shared via Fiverr)"]
+    },
+    {
+      "word": "card",
+      "alternatives": ["payment method", "order method"]
+    },
+    {
+      "word": "bank",
+      "alternatives": ["payment platform"]
+    },
+    {
+      "word": "transfer",
+      "alternatives": ["send via Fiverr"]
+    },
+    {
+      "word": "invoice",
+      "alternatives": ["order summary", "order details"]
+    },
+    {
+      "word": "credentials",
+      "alternatives": ["login info shared securely via Fiverr"]
+    },
+    {
+      "word": "password",
+      "alternatives": ["secure login info"]
+    },
+    {
+      "word": "paypal",
+      "alternatives": ["Fiverr payment method"]
+    },
+    {
+      "word": "venmo",
+      "alternatives": ["Fiverr payment method"]
+    }
+  ]
+}
