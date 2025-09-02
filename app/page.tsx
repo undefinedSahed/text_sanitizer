@@ -1,8 +1,12 @@
+import Checker from "@/components/checker";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-between p-24">
-      <h1 className="text-4xl font-bold">Welcome to SAA Text Sanitizer</h1>
-      <p className="mt-4 text-5xl">This is a simple Next.js application.</p>
+    <main>
+      <h1 className="text-4xl text-center mx-auto max-w-2xl font-bold pt-12">
+        Welcome to SAA Text Sanitizer
+      </h1>
+      <Checker />
     </main>
   );
 }
