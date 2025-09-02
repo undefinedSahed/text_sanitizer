@@ -11,7 +11,7 @@ export default function Navbar() {
           alt="ScaleUp Ads Agency Logo"
           width={100}
           height={50}
-          className="object-contain"
+          className="object-contain w-auto h-auto bg-black dark:bg-transparent"
         />
         <div className="">
           <ThemeToggleButton />
